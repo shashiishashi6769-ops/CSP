@@ -1,0 +1,33 @@
+import React, {useState} from 'react';
+function myFrom() {
+    const[name, setName] = useState('');
+    const[email, setEmail] = us
+    const handleSubmit = (event) => {
+      event.preventDefault();
+      console.log('From submitted:', {name, email});
+    };
+    return (
+      <form onSubmit= {handleSubmit}>
+        <label>
+         Name:
+        <input
+         type="text"
+         value={name}
+         onChange={(e) => setName(e. target.value)}
+       />
+     </label>
+     <br />
+     <label>
+      Email:
+      <input
+        type="email"
+        value={email}
+        onChange={(e) => setEmail(e. target.value)}
+        />
+        </label>
+        <br />
+        <button type="submit">Submit</button>
+        </form>
+        );
+}
+export default myForm
